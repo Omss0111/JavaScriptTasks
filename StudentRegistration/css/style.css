@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  margin: 0;
+  padding: 25px;
+}
+
+.container {
+  width: 420px;
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 22px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px #00000018;
+}
+
+h2 {
+  text-align: center;
+  color: #17365d;
+}
+
+label {
+  display: block;
+  margin-top: 13px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input:not([type="radio"]),
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #232878c8;
+}
+
+.error {
+  display: block;
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+  margin-bottom: 7px;
+}
+
+.gender-section {
+  margin-top: 15px;
+}
+
+.gender-section .gender-title {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.gender-section input[type="radio"] {
+  width: auto;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.gender-section label:not(.gender-title) {
+  display: inline-block;
+  margin: 0 18px 0 0;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+button {
+  padding: 10px 17px;
+  border: 0;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.register-btn {
+  background: #1769aa;
+}
+
+.clear-btn {
+  background: #777;
+}
+
+button:hover {
+  opacity: 0.88;
+}

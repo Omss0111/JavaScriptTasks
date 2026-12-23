@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Addition</title>
+  </head>
+  <body>
+    Enter First Number : <input type="text" id="num1" /> <br /><br />
+    Enter Second Number : <input type="text" id="num2" /> <br /><br />
+
+    <button onclick="sum()">SUM</button>
+    <button onclick="sub(num1, num2)">SUBTRACT</button> <br /><br />
+    Result : <input type="text" id="Result" readonly /><br /><br />
+    <label id="lblResult" style="background-color: yellow;">RESULT : </label><br /><br />
+
+    <script>
+      function sum() {
+        let a = parseInt(document.getElementById("num1").value);
+        let b = parseInt(document.getElementById("num2").value);
+        // let c = a + b;
+        Result.value = a + b;
+        lblResult.innerHTML = "SUM : " + (a + b);
+
+        // alert("sum : " + c);
+      }
+
+      function sub(a, b) {
+        let c = parseInt(a.value) - parseInt(b.value);
+        Result.value = c;
+        lblResult.innerHTML = "SUBTRACT : " + c;
+
+        // alert("subtract : " + c);
+      }
+    </script>
+  </body>
+</html>
